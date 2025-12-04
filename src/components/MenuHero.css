@@ -1,0 +1,44 @@
+#mealHeader {
+  position: relative;
+  height: 50vh;
+  background: url("../images/menu-hero.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+.meal-content h1 {
+  font-size: 5rem;
+}
+#menuParagraph {
+  font-size: 1.2rem;
+  max-width: 800px;
+}
+
+#mealHeader {
+  background: url("../images/men.png") center/cover no-repeat;
+  /* Fallback or remove if you use a solid color/pattern */
+  background-color: #ccc;
+  color: white;
+}
+
+/* Overlay for better text readability on images */
+#mealHeader::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4); /* Dark overlay */
+  z-index: 1;
+}
+
+.meal-content h1 {
+  color: white;
+}
+
+#menuParagraph {
+  color: white;
+}
